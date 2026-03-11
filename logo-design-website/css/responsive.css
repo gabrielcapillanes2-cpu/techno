@@ -1,0 +1,657 @@
+/* ===== RESPONSIVE CSS ===== */
+/* This file handles all responsive design for mobile, tablet, and desktop */
+
+/* ===== TABLET DEVICES (768px - 1024px) ===== */
+@media (max-width: 1024px) {
+    .dashboard-section {
+        padding: 2rem;
+    }
+
+    .stat-card {
+        padding: 2rem;
+    }
+
+    .profile-info {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .dashboard-content {
+        padding: 2rem;
+    }
+
+    .navbar-container {
+        padding: 0 15px;
+    }
+
+    .services-grid,
+    .features-grid,
+    .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-form {
+        max-width: 100%;
+    }
+
+    .hero-content h2 {
+        font-size: 2.3rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+}
+
+/* ===== MEDIUM DEVICES (768px) ===== */
+@media (max-width: 768px) {
+    /* Dashboard */
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 250px;
+        height: 100vh;
+        z-index: 1000;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .sidebar.active {
+        transform: translateX(0);
+    }
+
+    .dashboard-content {
+        margin-left: 0;
+        padding: 1.5rem;
+    }
+
+    .top-bar {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .top-bar h2 {
+        font-size: 1.5rem;
+    }
+
+    .dashboard-section {
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .dashboard-section h3 {
+        font-size: 1.4rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .stat-card {
+        padding: 1.5rem;
+        min-height: 140px;
+    }
+
+    .stat-icon {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .stat-content h4 {
+        font-size: 0.85rem;
+    }
+
+    .profile-info {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .profile-field {
+        padding: 1.5rem;
+    }
+
+    .profile-field label {
+        font-size: 0.85rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .profile-field p {
+        font-size: 1rem;
+    }
+
+    .message-compose {
+        padding: 1.5rem;
+    }
+
+    .message-compose textarea {
+        min-height: 120px;
+    }
+
+    .messages-list {
+        max-height: 350px;
+        gap: 1rem;
+    }
+
+    .message-item {
+        padding: 1rem;
+    }
+
+    .orders-table th,
+    .orders-table td {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+
+    .btn-submit {
+        width: 100%;
+    }
+
+    /* Navigation */
+    .nav-menu {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        justify-content: center;
+    }
+
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+
+    .btn-primary, 
+    .btn-secondary, 
+    .btn-admin {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    /* Services Section */
+    .services-grid,
+    .features-grid,
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .service-card,
+    .feature-card,
+    .review-card {
+        padding: 1.5rem;
+    }
+
+    /* Contact Section */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-info {
+        gap: 1.5rem;
+    }
+
+    .contact-form {
+        gap: 0.8rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+
+    /* Auth */
+    .auth-box {
+        padding: 2rem;
+        max-width: 90%;
+    }
+
+    .auth-box h2 {
+        font-size: 1.5rem;
+    }
+
+    .form-group {
+        margin-bottom: 1.2rem;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 1.5rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* ===== SMALL DEVICES (480px) ===== */
+@media (max-width: 480px) {
+    /* Dashboard */
+    .dashboard-content {
+        padding: 1rem;
+    }
+
+    .top-bar {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .top-bar h2 {
+        font-size: 1.2rem;
+    }
+
+    .user-info p {
+        font-size: 0.8rem;
+    }
+
+    .dashboard-section {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .dashboard-section h3 {
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .stat-card {
+        padding: 1.2rem;
+        min-height: 120px;
+    }
+
+    .stat-icon {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .stat-number {
+        font-size: 1.6rem;
+    }
+
+    .stat-content h4 {
+        font-size: 0.8rem;
+    }
+
+    .message-compose {
+        padding: 1rem;
+    }
+
+    .message-compose h4 {
+        font-size: 1.1rem;
+    }
+
+    .message-compose textarea {
+        min-height: 100px;
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    .btn-submit {
+        width: 100%;
+        padding: 12px;
+        margin-top: 0.8rem;
+    }
+
+    .profile-field {
+        padding: 1rem;
+    }
+
+    .profile-field label {
+        font-size: 0.8rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .profile-field p {
+        font-size: 0.95rem;
+    }
+
+    .orders-table th,
+    .orders-table td {
+        padding: 8px;
+        font-size: 0.75rem;
+    }
+
+    .messages-list {
+        max-height: 300px;
+        gap: 0.8rem;
+    }
+
+    .message-item {
+        padding: 0.8rem;
+    }
+
+    .message-header {
+        font-size: 0.85rem;
+    }
+
+    .message-text {
+        font-size: 0.9rem;
+    }
+
+    .reply-form {
+        gap: 0.8rem;
+    }
+
+    .btn-small {
+        padding: 5px 10px;
+        font-size: 0.75rem;
+    }
+
+    /* Navigation */
+    .navbar {
+        padding: 0.8rem 0;
+    }
+
+    .navbar-container {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .logo h1 {
+        font-size: 1.3rem;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 0.5rem;
+        width: 100%;
+    }
+
+    .nav-menu a {
+        padding: 0.5rem;
+        text-align: center;
+    }
+
+    .btn-primary, 
+    .btn-secondary, 
+    .btn-admin {
+        padding: 0.4rem 0.6rem;
+        font-size: 0.8rem;
+        width: 100%;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 1.5rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .cta-button {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+    }
+
+    /* Sections */
+    .features,
+    .services,
+    .reviews,
+    .contact {
+        padding: 40px 15px;
+    }
+
+    .features h2,
+    .services h2,
+    .reviews h2,
+    .contact h2 {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .services-grid,
+    .features-grid,
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .service-card,
+    .feature-card,
+    .review-card {
+        padding: 1.2rem;
+    }
+
+    .service-icon,
+    .feature-icon {
+        font-size: 2rem;
+    }
+
+    .service-price {
+        font-size: 1.3rem;
+    }
+
+    .btn-service {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+
+    /* Contact */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .contact-info {
+        gap: 1.2rem;
+    }
+
+    .info-item h4 {
+        font-size: 0.95rem;
+    }
+
+    .contact-form {
+        gap: 0.8rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    /* Auth */
+    .auth-container {
+        padding: 15px;
+    }
+
+    .auth-box {
+        padding: 1.5rem;
+        max-width: 100%;
+    }
+
+    .auth-box h2 {
+        font-size: 1.3rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .form-group {
+        margin-bottom: 1rem;
+    }
+
+    .form-group label {
+        font-size: 0.9rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    .auth-link {
+        margin-top: 1rem;
+    }
+
+    .auth-link a {
+        font-size: 0.85rem;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 1.2rem;
+        font-size: 0.85rem;
+    }
+
+    /* Sidebar */
+    .sidebar-header {
+        padding: 0 1rem 1.5rem;
+    }
+
+    .sidebar-header h3 {
+        font-size: 1.2rem;
+    }
+
+    .nav-link {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ===== EXTRA SMALL DEVICES (320px) ===== */
+@media (max-width: 320px) {
+    .dashboard-section {
+        padding: 0.8rem;
+    }
+
+    .dashboard-section h3 {
+        font-size: 1rem;
+    }
+
+    .stat-card {
+        padding: 1rem;
+        min-height: 100px;
+    }
+
+    .stat-icon {
+        font-size: 1.8rem;
+    }
+
+    .stat-number {
+        font-size: 1.4rem;
+    }
+
+    .top-bar h2 {
+        font-size: 1rem;
+    }
+
+    .hero-content h2 {
+        font-size: 1.3rem;
+    }
+
+    .features h2,
+    .services h2,
+    .reviews h2,
+    .contact h2 {
+        font-size: 1.5rem;
+    }
+
+    .auth-box {
+        padding: 1.2rem;
+    }
+
+    .btn-submit,
+    .btn-secondary {
+        padding: 10px 16px;
+        font-size: 0.85rem;
+    }
+
+    .profile-field {
+        padding: 0.8rem;
+    }
+
+    .message-compose {
+        padding: 0.8rem;
+    }
+
+    .message-compose textarea {
+        min-height: 90px;
+        padding: 8px;
+        font-size: 0.85rem;
+    }
+}
+
+/* ===== ORIENTATION ===== */
+@media (orientation: landscape) and (max-height: 500px) {
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .dashboard-section {
+        margin-bottom: 1.5rem;
+    }
+
+    .messages-list {
+        max-height: 300px;
+    }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+    .navbar,
+    .footer,
+    .sidebar,
+    .btn-submit,
+    .btn-secondary,
+    .btn-service {
+        display: none;
+    }
+
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-content {
+        margin-left: 0;
+        padding: 0;
+    }
+
+    .dashboard-section {
+        box-shadow: none;
+        page-break-inside: avoid;
+    }
+}
